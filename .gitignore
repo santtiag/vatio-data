@@ -1,5 +1,2 @@
-./ClimateVariables/convert.py
-./ClimateVariables/Climate_Variables_1.xlsx
-./ClimateVariables/Climate_Variables_1.csv
-./ClimateVariables/variable_climaticas.csv
-./BlqF/Blq5_Datos_Electricidad_2_ll.xlsx
+./ClimateVariables/*
+!./ClimateVariables/Climate_Variables_1.csv
